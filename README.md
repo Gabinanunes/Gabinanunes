@@ -31,4 +31,4 @@ Aplicativo mobile para organização e gerenciamento de tarefas, com foco em pra
 ### 📫 Vamos nos conectar?
 
 - GitHub: [@Gabinanunes](https://github.com/Gabinanunes)
-- LinkedIn: [Adicione seu LinkedIn aqui](https://www.linkedin.com/in/gabriella-nascimento-82773920b/)
+- LinkedIn: [Me adicione aqui](https://www.linkedin.com/in/gabriella-nascimento-82773920b/)

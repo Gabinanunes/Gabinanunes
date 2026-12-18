@@ -1,16 +1,34 @@
-## Hi there 👋
+# Olá! Eu sou a Gabriella Nascimento 👋
 
-<!--
-**Gabinanunes/Gabinanunes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Desenvolvedora Mobile | React Native | TypeScript
 
-Here are some ideas to get you started:
+Sou desenvolvedora com experiência em desenvolvimento e manutenção de aplicações mobile, incluindo atuação no aplicativo do Banco do Brasil, na área de investimentos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento mobile e construindo projetos próprios para colocar em prática minhas habilidades.
+
+### 💻 Tecnologias e ferramentas
+
+- React Native
+- TypeScript
+- JavaScript
+- Expo
+- Git e GitHub
+
+### 🚀 Projetos em destaque
+
+**EasyTask**
+Aplicativo mobile para organização e gerenciamento de tarefas, com foco em praticidade, acessibilidade e experiência do usuário.
+
+🔗 [Acessar repositório](https://github.com/Gabinanunes/easyTask)
+
+### 🎯 Objetivos
+
+- Aprimorar minhas habilidades em desenvolvimento mobile.
+- Desenvolver aplicações funcionais e acessíveis.
+- Aprender novas tecnologias e boas práticas.
+- Crescer profissionalmente na área de desenvolvimento de software.
+
+### 📫 Vamos nos conectar?
+
+- GitHub: [@Gabinanunes](https://github.com/Gabinanunes)
+- LinkedIn: [Adicione seu LinkedIn aqui](https://www.linkedin.com/in/gabriella-nascimento-82773920b/)
